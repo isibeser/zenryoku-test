@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 250,
-    "version": "0.1.250",
-    "datum": "2026-11-28T14:53:00Z",
+    "nummer": 253,
+    "version": "0.1.253",
+    "datum": "2026-11-28T17:54:11Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Truhen leuchten von innen",
     "Truhen-Lager",
-    "Truhen öffnen aufgeräumt",
-    "Jins Schwertwechsel wie im Anime"
+    "Truhen öffnen aufgeräumt"
   ]
 }
