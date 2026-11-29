@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 267,
-    "version": "0.1.267",
-    "datum": "2026-11-29T20:01:39Z",
+    "nummer": 268,
+    "version": "0.1.268",
+    "datum": "2026-11-29T21:14:06Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Effekte leuchten wie im Browser",
     "Jin: Folgen (Probe)",
-    "Jin zieht sein Schwert wie im Anime",
-    "Augen in Großaufnahme"
+    "Jin zieht sein Schwert wie im Anime"
   ]
 }
