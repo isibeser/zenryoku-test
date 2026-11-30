@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 279,
-    "version": "0.1.279",
-    "datum": "2026-11-30T17:21:45Z",
+    "nummer": 280,
+    "version": "0.1.280",
+    "datum": "2026-11-30T19:19:18Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Bildfehler beseitigt",
-    "Leuchten wie im Browser",
-    "Aura wie im Browser"
+    "Jin zieht mit Spannung",
+    "Neuer Kämpfer in Arbeit: Nevar",
+    "Bildfehler beseitigt"
   ]
 }
