@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 286,
-    "version": "0.1.286",
-    "datum": "2026-12-01T06:40:48Z",
+    "nummer": 288,
+    "version": "0.1.288",
+    "datum": "2026-12-01T07:15:11Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -14,7 +14,7 @@
   "festAb": 184,
   "neu": [
     "Jede Fähigkeit, eigene Kombo",
-    "Folge-Angriffe wie im Anime",
-    "Ausweichen mit drei Ladungen"
+    "Neuer Kämpfer: Nevar",
+    "Folge-Angriffe wie im Anime"
   ]
 }
