@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 285,
-    "version": "0.1.285",
-    "datum": "2026-12-01T01:40:20Z",
+    "nummer": 286,
+    "version": "0.1.286",
+    "datum": "2026-12-01T06:40:48Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Jede Fähigkeit, eigene Kombo",
     "Folge-Angriffe wie im Anime",
-    "Ausweichen mit drei Ladungen",
-    "Neue Knöpfe und Leisten"
+    "Ausweichen mit drei Ladungen"
   ]
 }
