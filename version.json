@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 293,
-    "version": "0.1.293",
-    "datum": "2026-12-01T14:11:12Z",
+    "nummer": 294,
+    "version": "0.1.294",
+    "datum": "2026-12-01T16:06:48Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Echte Bewegungen",
     "Nevar online und echter Eisboden",
-    "Nevars Eis",
-    "Jede Fähigkeit, eigene Kombo"
+    "Nevars Eis"
   ]
 }
