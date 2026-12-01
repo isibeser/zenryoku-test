@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 296,
-    "version": "0.1.296",
-    "datum": "2026-12-01T18:51:25Z",
+    "nummer": 298,
+    "version": "0.1.298",
+    "datum": "2026-12-01T21:23:21Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 297,
-    "version": "0.1.297"
+    "nummer": 298,
+    "version": "0.1.298"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Nevar und Morvhel lebendig, mehr Eis",
-    "Echte Bewegungen",
-    "Nevar online und echter Eisboden"
+    "Folgen mit einem Knopf",
+    "Saubere Figuren",
+    "Nevars Eis auch in der Luft"
   ]
 }
