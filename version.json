@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 298,
-    "version": "0.1.298",
-    "datum": "2026-12-01T21:23:21Z",
+    "nummer": 299,
+    "version": "0.1.299",
+    "datum": "2026-12-02T00:14:51Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 298,
-    "version": "0.1.298"
+    "nummer": 299,
+    "version": "0.1.299"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Folgen mit einem Knopf",
-    "Saubere Figuren",
-    "Nevars Eis auch in der Luft"
+    "Kaels Feuerring brennt",
+    "Schärferes Bild",
+    "Schärfere Augen in Arbeit"
   ]
 }
