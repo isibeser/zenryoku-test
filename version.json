@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 299,
-    "version": "0.1.299",
-    "datum": "2026-12-02T00:14:51Z",
+    "nummer": 300,
+    "version": "0.1.300",
+    "datum": "2026-12-02T06:32:42Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 299,
-    "version": "0.1.299"
+    "nummer": 300,
+    "version": "0.1.300"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Neue Gesichter",
     "Kaels Feuerring brennt",
-    "Schärferes Bild",
-    "Schärfere Augen in Arbeit"
+    "Schärferes Bild"
   ]
 }
