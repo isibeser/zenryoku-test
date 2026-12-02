@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 306,
-    "version": "0.1.306",
-    "datum": "2026-12-02T20:17:08Z",
+    "nummer": 307,
+    "version": "0.1.307",
+    "datum": "2026-12-02T22:27:12Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 306,
-    "version": "0.1.306"
+    "nummer": 307,
+    "version": "0.1.307"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Aura nur, wenn es zählt",
-    "Ottilies Begleiter mit Gesicht",
-    "Tyraths neue Keule"
+    "Versus-Bild vor dem Kampf",
+    "Keine Abstürze mehr nach vielen Kämpfen",
+    "Aura nur, wenn es zählt"
   ]
 }
