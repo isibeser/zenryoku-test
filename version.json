@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 303,
-    "version": "0.1.303",
-    "datum": "2026-12-02T17:59:01Z",
+    "nummer": 305,
+    "version": "0.1.305",
+    "datum": "2026-12-02T19:24:13Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Lächeln mit offenen Augen",
-    "Augen offen beim Lächeln",
-    "Neue Gesichter"
+    "Aura nur, wenn es zählt",
+    "Ottilies Begleiter mit Gesicht",
+    "Tyraths neue Keule"
   ]
 }
