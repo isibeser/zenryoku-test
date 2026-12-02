@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 301,
-    "version": "0.1.301",
-    "datum": "2026-12-02T10:17:15Z",
+    "nummer": 302,
+    "version": "0.1.302",
+    "datum": "2026-12-02T16:01:28Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 301,
-    "version": "0.1.301"
+    "nummer": 302,
+    "version": "0.1.302"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Lächeln mit offenen Augen",
     "Augen offen beim Lächeln",
-    "Neue Gesichter",
-    "Kaels Feuerring brennt"
+    "Neue Gesichter"
   ]
 }
