@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 320,
-    "version": "0.1.320",
-    "datum": "2026-12-03T16:20:24Z",
+    "nummer": 321,
+    "version": "0.1.321",
+    "datum": "2026-12-03T17:35:49Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Gorran sauberer",
+    "Saubere Körper",
     "Nevars Eis in der Luft",
-    "Finale trifft"
+    "Gorran sauberer"
   ]
 }
