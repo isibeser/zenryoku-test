@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 309,
-    "version": "0.1.309",
-    "datum": "2026-12-03T01:50:49Z",
+    "nummer": 310,
+    "version": "0.1.310",
+    "datum": "2026-12-03T03:38:19Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Neue Kämpferwahl",
-    "Weniger Speicher",
-    "Versus-Bild vor dem Kampf"
+    "Lade-Anzeige",
+    "Einschlag-Bilder",
+    "Effekte am Körper"
   ]
 }
