@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 313,
-    "version": "0.1.313",
-    "datum": "2026-12-03T06:44:19Z",
+    "nummer": 314,
+    "version": "0.1.314",
+    "datum": "2026-12-03T07:22:11Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 313,
-    "version": "0.1.313"
+    "nummer": 314,
+    "version": "0.1.314"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Ottilies Begleiter klar",
-    "Lade-Anzeige",
-    "Einschlag-Bilder"
+    "Freie Sicht auf den Kampf",
+    "Nevar im Versus",
+    "Ottilies Begleiter klar"
   ]
 }
