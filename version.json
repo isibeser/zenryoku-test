@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 332,
-    "version": "0.1.332",
-    "datum": "2026-12-04T15:48:20Z",
+    "nummer": 333,
+    "version": "0.1.333",
+    "datum": "2026-12-04T16:59:06Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Saubere Kleidung in Bewegung",
     "Feste Fäuste",
-    "Saubere Hände",
-    "Saubere Körper"
+    "Saubere Hände"
   ]
 }
