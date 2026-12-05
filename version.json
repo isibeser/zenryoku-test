@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 338,
-    "version": "0.1.338",
-    "datum": "2026-12-05T03:31:32Z",
+    "nummer": 339,
+    "version": "0.1.339",
+    "datum": "2026-12-05T05:59:53Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Kael neu gebaut",
-    "Super treffen auch in der Luft",
-    "Eis am Boden, Schnitte in der Luft"
+    "Aldric und Morvhel neu gebaut",
+    "Vale neu gebaut",
+    "Gorran neu gebaut"
   ]
 }
