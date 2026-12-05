@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 339,
-    "version": "0.1.339",
-    "datum": "2026-12-05T05:59:53Z",
+    "nummer": 346,
+    "version": "0.1.346",
+    "datum": "2026-12-05T12:53:01Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 341,
-    "version": "0.1.341"
+    "nummer": 346,
+    "version": "0.1.346"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Aldric und Morvhel neu gebaut",
-    "Vale neu gebaut",
-    "Gorran neu gebaut"
+    "Aldrics Mantel geht mit",
+    "Kaels Mantel geht mit",
+    "Gorran, Vale, Morvhel wie vorher"
   ]
 }
