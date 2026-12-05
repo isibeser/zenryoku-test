@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 336,
-    "version": "0.1.336",
-    "datum": "2026-12-04T22:59:58Z",
+    "nummer": 337,
+    "version": "0.1.337",
+    "datum": "2026-12-05T01:06:26Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Kael neu gebaut",
     "Super treffen auch in der Luft",
-    "Eis am Boden, Schnitte in der Luft",
-    "Saubere Kleidung in Bewegung"
+    "Eis am Boden, Schnitte in der Luft"
   ]
 }
