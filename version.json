@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 350,
-    "version": "0.1.350",
-    "datum": "2026-12-05T20:09:49Z",
+    "nummer": 351,
+    "version": "0.1.351",
+    "datum": "2026-12-06T00:05:23Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Kämpfer atmen",
     "Mäntel aus echtem Stoff",
-    "Kael brennt auch in der Luft",
-    "Aldrics Mantel geht mit"
+    "Kael brennt auch in der Luft"
   ]
 }
