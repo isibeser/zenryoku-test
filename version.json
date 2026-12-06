@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 355,
-    "version": "0.1.355",
-    "datum": "2026-12-06T12:32:07Z",
+    "nummer": 357,
+    "version": "0.1.357",
+    "datum": "2026-12-06T13:31:11Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Mehr Gesten im Menü",
-    "Saubere Kleidung",
-    "Gesten passen zum Körper"
+    "Neue Namen",
+    "Flüssiger blättern",
+    "Leistungsbericht für Tester"
   ]
 }
