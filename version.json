@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 351,
-    "version": "0.1.351",
-    "datum": "2026-12-06T00:05:23Z",
+    "nummer": 352,
+    "version": "0.1.352",
+    "datum": "2026-12-06T06:40:32Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Alle bewegen sich im Menü",
     "Kämpfer atmen",
-    "Mäntel aus echtem Stoff",
-    "Kael brennt auch in der Luft"
+    "Mäntel aus echtem Stoff"
   ]
 }
