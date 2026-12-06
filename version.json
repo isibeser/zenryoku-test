@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 354,
-    "version": "0.1.354",
-    "datum": "2026-12-06T09:32:36Z",
+    "nummer": 355,
+    "version": "0.1.355",
+    "datum": "2026-12-06T12:32:07Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Gesten passen zum Körper",
-    "Menü ohne Durchdringen",
-    "Kämpfer atmen"
+    "Mehr Gesten im Menü",
+    "Saubere Kleidung",
+    "Gesten passen zum Körper"
   ]
 }
