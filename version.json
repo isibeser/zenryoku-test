@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 361,
-    "version": "0.1.361",
-    "datum": "2026-12-06T19:18:58Z",
+    "nummer": 362,
+    "version": "0.1.362",
+    "datum": "2026-12-06T22:40:54Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Jin zeigt Gesten",
-    "Stufen sauber",
-    "Kleidung sitzt"
+    "Saubere Achseln",
+    "Gorran steht sauber",
+    "Jin zeigt Gesten"
   ]
 }
