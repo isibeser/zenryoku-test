@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 368,
-    "version": "0.1.368",
-    "datum": "2026-12-07T17:22:00Z",
+    "nummer": 371,
+    "version": "0.1.371",
+    "datum": "2026-12-07T22:34:09Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 349,
-    "version": "0.1.349"
+    "nummer": 371,
+    "version": "0.1.371"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Saubere Kleidung und Fäuste",
-    "Online-Duell genauer",
-    "Flüssiger blättern, weniger Speicher"
+    "Neue Gestalt in den Stufen",
+    "Stufen mit eigenem Leuchten",
+    "Gorrans Bart"
   ]
 }
