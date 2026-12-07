@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 367,
-    "version": "0.1.367",
-    "datum": "2026-12-07T12:22:49Z",
+    "nummer": 368,
+    "version": "0.1.368",
+    "datum": "2026-12-07T17:22:00Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Saubere Kleidung und Fäuste",
     "Online-Duell genauer",
-    "Flüssiger blättern, weniger Speicher",
-    "Mehr Leben auf der Bühne"
+    "Flüssiger blättern, weniger Speicher"
   ]
 }
