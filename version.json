@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 371,
-    "version": "0.1.371",
-    "datum": "2026-12-07T22:34:09Z",
+    "nummer": 372,
+    "version": "0.1.372",
+    "datum": "2026-12-08T18:22:46Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 371,
-    "version": "0.1.371"
+    "nummer": 372,
+    "version": "0.1.372"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Starke Folgen treffen in der Luft",
     "Neue Gestalt in den Stufen",
-    "Stufen mit eigenem Leuchten",
-    "Gorrans Bart"
+    "Stufen mit eigenem Leuchten"
   ]
 }
