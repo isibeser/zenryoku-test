@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 372,
-    "version": "0.1.372",
-    "datum": "2026-12-08T18:22:46Z",
+    "nummer": 373,
+    "version": "0.1.373",
+    "datum": "2026-12-08T22:16:19Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 372,
-    "version": "0.1.372"
+    "nummer": 373,
+    "version": "0.1.373"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Fähigkeiten wirken in der Luft",
     "Starke Folgen treffen in der Luft",
-    "Neue Gestalt in den Stufen",
-    "Stufen mit eigenem Leuchten"
+    "Neue Gestalt in den Stufen"
   ]
 }
