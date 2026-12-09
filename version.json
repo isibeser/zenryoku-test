@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 373,
-    "version": "0.1.373",
-    "datum": "2026-12-08T22:16:19Z",
+    "nummer": 376,
+    "version": "0.1.376",
+    "datum": "2026-12-09T20:05:04Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 375,
-    "version": "0.1.375"
+    "nummer": 376,
+    "version": "0.1.376"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Flüssigere Kämpferwahl",
-    "Jins Stichwelle in der Luft",
-    "Fähigkeiten wirken in der Luft"
+    "Feuer wie früher, Steine nie schwarz",
+    "iPhone wärmt die Grafik vor",
+    "Flüssigere Kämpferwahl"
   ]
 }
