@@ -1,14 +1,14 @@
 {
   "android": {
-    "nummer": 376,
-    "version": "0.1.376",
-    "datum": "2026-12-09T20:05:04Z",
+    "nummer": 377,
+    "version": "0.1.377",
+    "datum": "2026-12-09T21:37:47Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 376,
-    "version": "0.1.376"
+    "nummer": 377,
+    "version": "0.1.377"
   },
   "mindestNummer": 0,
   "festAb": 184,
