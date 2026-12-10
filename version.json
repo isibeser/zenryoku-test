@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 379,
-    "version": "0.1.379",
-    "datum": "2026-12-10T06:02:51Z",
+    "nummer": 380,
+    "version": "0.1.380",
+    "datum": "2026-12-10T17:24:34Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 379,
-    "version": "0.1.379"
+    "nummer": 380,
+    "version": "0.1.380"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Gorrans Steine wieder aus Stein",
     "Lange Sitzungen bleiben leicht",
-    "Kampfstart ohne Menü-Rest",
-    "Feuer wie früher, Steine nie schwarz"
+    "Kampfstart ohne Menü-Rest"
   ]
 }
