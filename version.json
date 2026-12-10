@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 378,
-    "version": "0.1.378",
-    "datum": "2026-12-09T23:58:19Z",
+    "nummer": 379,
+    "version": "0.1.379",
+    "datum": "2026-12-10T06:02:51Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 378,
-    "version": "0.1.378"
+    "nummer": 379,
+    "version": "0.1.379"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Lange Sitzungen bleiben leicht",
     "Kampfstart ohne Menü-Rest",
-    "Feuer wie früher, Steine nie schwarz",
-    "iPhone wärmt die Grafik vor"
+    "Feuer wie früher, Steine nie schwarz"
   ]
 }
