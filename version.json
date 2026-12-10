@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 380,
-    "version": "0.1.380",
-    "datum": "2026-12-10T17:24:34Z",
+    "nummer": 381,
+    "version": "0.1.381",
+    "datum": "2026-12-10T20:41:54Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Gorrans Steine wieder aus Stein",
-    "Lange Sitzungen bleiben leicht",
-    "Kampfstart ohne Menü-Rest"
+    "Kämpferwahl ohne Ruckler",
+    "Anime-Feuer: dicht und orange",
+    "Jedes iPhone startet ohne Ruckler"
   ]
 }
