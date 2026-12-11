@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 383,
-    "version": "0.1.383",
-    "datum": "2026-12-11T09:01:11Z",
+    "nummer": 386,
+    "version": "0.1.386",
+    "datum": "2026-12-11T15:54:40Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 383,
-    "version": "0.1.383"
+    "nummer": 386,
+    "version": "0.1.386"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Eigener Klang für Super und Ulti",
-    "Feuer wie früher",
-    "Blitze auch in der Luft"
+    "Feuer leuchtet",
+    "Hände nicht mehr durch Haare und Körper",
+    "Eigener Klang für Super und Ulti"
   ]
 }
