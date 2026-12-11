@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 387,
-    "version": "0.1.387",
-    "datum": "2026-12-11T18:45:52Z",
+    "nummer": 388,
+    "version": "0.1.388",
+    "datum": "2026-12-11T21:26:44Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Feuer leuchtet",
-    "Hände nicht mehr durch Haare und Körper",
-    "Eigener Klang für Super und Ulti"
+    "Flammenleib-Sturm",
+    "Kaels Hals",
+    "Feuer leuchtet"
   ]
 }
