@@ -18,12 +18,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.1.391",
-          "buildVersion": "391",
-          "date": "2026-12-12T12:32:55Z",
-          "localizedDescription": "Test-Fassung 0.1.391 vom 12.12.2026, 13:32 Uhr.",
-          "downloadURL": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU-0.1.391.ipa",
-          "size": 507410450,
+          "version": "0.1.392",
+          "buildVersion": "392",
+          "date": "2026-12-12T15:46:32Z",
+          "localizedDescription": "Test-Fassung 0.1.392 vom 12.12.2026, 16:46 Uhr.",
+          "downloadURL": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU-0.1.392.ipa",
+          "size": 507412923,
           "minOSVersion": "15.0"
         }
       ],
@@ -31,11 +31,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.391",
-      "versionDate": "2026-12-12T12:32:55Z",
-      "versionDescription": "Test-Fassung 0.1.391 vom 12.12.2026, 13:32 Uhr.",
-      "downloadURL": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU-0.1.391.ipa",
-      "size": 507410450
+      "version": "0.1.392",
+      "versionDate": "2026-12-12T15:46:32Z",
+      "versionDescription": "Test-Fassung 0.1.392 vom 12.12.2026, 16:46 Uhr.",
+      "downloadURL": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU-0.1.392.ipa",
+      "size": 507412923
     }
   ],
   "news": []
