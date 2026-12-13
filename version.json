@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 397,
-    "version": "0.1.397",
-    "datum": "2026-12-13T09:04:26Z",
+    "nummer": 398,
+    "version": "0.1.398",
+    "datum": "2026-12-13T13:21:39Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 397,
-    "version": "0.1.397"
+    "nummer": 398,
+    "version": "0.1.398"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Faire Teams",
-    "Neues zum Ausprobieren",
-    "Sichere Folge"
+    "Ab hier üben",
+    "Trainingsraum",
+    "Eigene ZENRYOKU-Stärke"
   ]
 }
