@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 398,
-    "version": "0.1.398",
-    "datum": "2026-12-13T13:21:39Z",
+    "nummer": 399,
+    "version": "0.1.399",
+    "datum": "2026-12-13T15:08:20Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Ab hier üben",
-    "Trainingsraum",
-    "Eigene ZENRYOKU-Stärke"
+    "ZENRYOKU mit Wucht",
+    "Siegelgeister",
+    "Ausgleich"
   ]
 }
