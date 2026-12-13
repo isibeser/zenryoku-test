@@ -7,14 +7,14 @@
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 400,
-    "version": "0.1.400"
+    "nummer": 401,
+    "version": "0.1.401"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Lernen lohnt sich",
-    "Eigenart",
-    "Neue Aufstellung"
+    "Alles an Bord",
+    "Gletscher aus Eis",
+    "Siegelgeister neu"
   ]
 }
