@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 399,
-    "version": "0.1.399",
-    "datum": "2026-12-13T15:08:20Z",
+    "nummer": 400,
+    "version": "0.1.400",
+    "datum": "2026-12-13T18:31:40Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 399,
-    "version": "0.1.399"
+    "nummer": 400,
+    "version": "0.1.400"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Weniger ist mehr",
-    "ZENRYOKU mit Wucht",
-    "Siegelgeister"
+    "Lernen lohnt sich",
+    "Eigenart",
+    "Neue Aufstellung"
   ]
 }
