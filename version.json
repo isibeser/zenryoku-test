@@ -7,14 +7,14 @@
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 401,
-    "version": "0.1.401"
+    "nummer": 403,
+    "version": "0.1.403"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Drei neue Kämpfer",
     "Kampfstart wie im Kino",
-    "Siegelgeister: ein Zug, eine Rettung",
-    "Alles an Bord"
+    "Siegelgeister: ein Zug, eine Rettung"
   ]
 }
