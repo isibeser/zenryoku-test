@@ -7,14 +7,14 @@
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 406,
-    "version": "0.1.406"
+    "nummer": 407,
+    "version": "0.1.407"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Neue Kämpfer leben",
-    "Silas befiehlt den Sand",
-    "Takeru wird zum Titan"
+    "Silas: Sand bis in die Luft",
+    "Takeru als gewaltiger Affe",
+    "Neue Kämpfer leben"
   ]
 }
