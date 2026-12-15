@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 404,
-    "version": "0.1.404",
-    "datum": "2026-12-14T20:27:52Z",
+    "nummer": 405,
+    "version": "0.1.405",
+    "datum": "2026-12-14T23:53:32Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 403,
-    "version": "0.1.403"
+    "nummer": 405,
+    "version": "0.1.405"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Drei neue Kämpfer",
-    "Kampfstart wie im Kino",
-    "Siegelgeister: ein Zug, eine Rettung"
+    "Silas befiehlt den Sand",
+    "Takeru wird zum Titan",
+    "Drei neue Kämpfer"
   ]
 }
