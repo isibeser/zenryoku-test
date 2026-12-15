@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 405,
-    "version": "0.1.405",
-    "datum": "2026-12-14T23:53:32Z",
+    "nummer": 406,
+    "version": "0.1.406",
+    "datum": "2026-12-15T10:12:23Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 405,
-    "version": "0.1.405"
+    "nummer": 406,
+    "version": "0.1.406"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Neue Kämpfer leben",
     "Silas befiehlt den Sand",
-    "Takeru wird zum Titan",
-    "Drei neue Kämpfer"
+    "Takeru wird zum Titan"
   ]
 }
