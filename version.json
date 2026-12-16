@@ -1,20 +1,20 @@
 {
   "android": {
-    "nummer": 411,
-    "version": "0.1.411",
-    "datum": "2026-12-15T21:52:28Z",
+    "nummer": 412,
+    "version": "0.1.412",
+    "datum": "2026-12-16T06:35:37Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 411,
-    "version": "0.1.411"
+    "nummer": 412,
+    "version": "0.1.412"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Neue Kämpfer sauberer",
     "Helfer spürst du jetzt",
-    "Silas: Sand wie im Anime",
-    "Siegelgeister fliegen ein"
+    "Silas: Sand wie im Anime"
   ]
 }
