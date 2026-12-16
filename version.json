@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 415,
-    "version": "0.1.415",
-    "datum": "2026-12-16T15:34:41Z",
+    "nummer": 416,
+    "version": "0.1.416",
+    "datum": "2026-12-16T18:40:18Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Ellbogen und Schultern geschlossen",
     "Neue Kämpfer sauberer",
-    "Helfer spürst du jetzt",
-    "Silas: Sand wie im Anime"
+    "Helfer spürst du jetzt"
   ]
 }
