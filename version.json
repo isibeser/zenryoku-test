@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 423,
-    "version": "0.1.423",
-    "datum": "2026-12-17T14:51:51Z",
+    "nummer": 424,
+    "version": "0.1.424",
+    "datum": "2026-12-17T19:31:07Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Takeru wie aus einem Guss",
     "Takeru Stufe 2 bewegt sich sauberer",
-    "Beschwörung in 3D",
-    "Neues Menü"
+    "Beschwörung in 3D"
   ]
 }
