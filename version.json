@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 418,
-    "version": "0.1.418",
-    "datum": "2026-12-17T00:09:43Z",
+    "nummer": 421,
+    "version": "0.1.421",
+    "datum": "2026-12-17T06:08:30Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
-    "Takeru Stufe 2 ganz geschlossen",
-    "Takerus Arme ohne Löcher",
-    "Ellbogen und Schultern geschlossen"
+    "Beschwörung in 3D",
+    "Neues Menü",
+    "Neue Gemälde"
   ]
 }
