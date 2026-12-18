@@ -1,8 +1,8 @@
 {
   "android": {
-    "nummer": 425,
-    "version": "0.1.425",
-    "datum": "2026-12-17T22:39:40Z",
+    "nummer": 426,
+    "version": "0.1.426",
+    "datum": "2026-12-18T07:06:27Z",
     "url": "https://github.com/isibeser/zenryoku-test/releases/download/zenryoku/ZENRYOKU.apk",
     "signatur": "fest"
   },
@@ -13,8 +13,8 @@
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Freier Blick",
     "Schläge mit Wucht",
-    "Konter-Sprung",
-    "Mitten im Kampf"
+    "Konter-Sprung"
   ]
 }
