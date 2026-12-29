@@ -7,14 +7,14 @@
     "signatur": "fest"
   },
   "iphone": {
-    "nummer": 540,
-    "version": "0.1.540"
+    "nummer": 541,
+    "version": "0.1.541"
   },
   "mindestNummer": 0,
   "festAb": 184,
   "neu": [
+    "Saubere Kämpfer von Nahem",
     "Garderobe: freie Sicht auf deinen Kämpfer",
-    "Kranich-Helfer und Platztausch",
-    "Dreißig neue Folgeattacken"
+    "Kranich-Helfer und Platztausch"
   ]
 }
